@@ -1,0 +1,47 @@
+Amazing Image Identifier
+Please choose an image to identify. 
+Select picture
+My app
+New title
+Button pressed
+pictures/my_picture.jpg
+Hello World!
+image
+The image you want identified
+Where to lookup image details
+Image identifier
+Amazing image identifier! 
+This application will identify images and tell you about their contents. Simply upload an image to see how it works. 
+post
+multipart/form-data
+file
+image_to_classify
+submit
+Upload
+Define the upload folder for the app
+upload_file
+Check if it's a POST request
+Get the image file from the request
+Get the filename of the image
+Save the file into the upload folder so it can be used elsewhere
+Redirect the user to the "uploaded_file" function,
+passing it the filename of the file that was just saved
+If it's not a POST request
+Upload new File
+UPLOAD_FOLDER
+Load the image from the supplied file path
+At the same time, resize it to the size the model expects
+Convert the image to an array of numbers, 
+and shape that array as the model expects
+Get the model's classification of the image
+Select the single most likely classification
+Return the string that identifies that classification
+Create a text-to-speech engine
+Tell the engine what to say
+Have the engine say it,
+and have your program wait until it finishes
+At this point you could print out article, 
+to see all of the data that you get back
+and pick some pieces you'd like to work with
+Get the title and some short details
+from the Wikipedia article
